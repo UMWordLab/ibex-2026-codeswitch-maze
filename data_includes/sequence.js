@@ -1,6 +1,6 @@
 PennController.ResetPrefix(null); // makes commmand names simpler
 
-var shuffleSequence = seq("consent", "demo", "intro",
+var shuffleSequence = seq("consent", "main", "demo", "intro",
     "startpractice",
     sepWith("sep", seq("practice")),
     "setcounter", // putting counter after practice so it won't increment all at the same time when participants show up, as that messes up lists
