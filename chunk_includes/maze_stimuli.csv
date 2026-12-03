@@ -15,8 +15,8 @@ item,condition,sentence,alternative,group
 7,switch_subj,This year all my dinero is going towards rent.,X-X-X away know how today an think offered dealt.,list2
 8,noswitch_subj,The farmer had to wait because the avocados were not ripe yet.,X-X-X expects its get jobs should see recyclable your may hike got.,list2
 8,switch_subj,The farmer had to wait because the aguacates were not ripe yet.,X-X-X expects its get jobs should see recyclable your may hike got.,list1
-9,noswitch_subj,Remember that her shoes are outside the house.,X-X-X than know placed him soundly few today.,list1
-9,switch_subj,Remember that her zapatos are outside the house.,X-X-X than know placed him soundly few today.,list2
+9,noswitch_subj,Remember that her shoes are outside the house.,X-X-X have know placed him soundly few today.,list1
+9,switch_subj,Remember that her zapatos are outside the house.,X-X-X have know placed him soundly few today.,list2
 10,noswitch_subj,It smelled good because the baker was baking this morning.,X-X-X symphony city should lot fondly how grades think having.,list2
 10,switch_subj,It smelled good because the panadero was baking this morning.,X-X-X symphony city should lot fondly how grades think having.,list1
 11,noswitch_subj,I told my mom that her soups are delicious.,X-X-X job if ran same know reopen him informed.,list1
@@ -35,14 +35,14 @@ item,condition,sentence,alternative,group
 17,switch_subj,It was raining so her maquillaje got smudged.,X-X-X our amounts see know painted ago peacocks.,list2
 18,noswitch_subj,The suit is dirty but his tie is clean.,X-X-X shook get salad know than vary me visit.,list2
 18,switch_subj,The suit is dirty but his corbata is clean.,X-X-X shook get salad know than vary me visit.,list1
-19,noswitch_subj,All his clothes and his toys are inside the cabinet.,X-X-X she january few but amid new design may viewed.,list1
-19,switch_subj,All his clothes and his juguetes are inside the cabinet.,X-X-X she january few but amid new design may viewed.,list2
+19,noswitch_subj,All his clothes and his toys are inside the cabinet.,X-X-X said january few but amid new design may viewed.,list1
+19,switch_subj,All his clothes and his juguetes are inside the cabinet.,X-X-X said january few but amid new design may viewed.,list2
 20,noswitch_subj,My dad said that the elves are in my garden.,X-X-X ran same year know waved new did as friday.,list2
 20,switch_subj,My mom said that the duendes are in my garden.,X-X-X ran same year know waved new did as friday.,list1
 21,noswitch_obj,Her mom went to the store to get groceries.,X-X-X may place he can gives do any saturdays.,list1
 21,switch_obj,Her mom went to the tienda to get groceries.,X-X-X may place he can gives do any saturdays.,list2
-22,noswitch_obj,The mayor is fixing up our town for the tourists.,X-X-X monday him mister did know gave been had theology.,list2
-22,switch_obj,The mayor is fixing up our pueblo for the tourists.,X-X-X monday him mister did know gave been had theology.,list1
+22,noswitch_obj,The mayor is fixing up our town for the tourists.,X-X-X decide him mister did know gave been had theology.,list2
+22,switch_obj,The mayor is fixing up our pueblo for the tourists.,X-X-X decide him mister did know gave been had theology.,list1
 23,noswitch_obj,The group of friends left the club late last night,X-X-X until him remember areas yes july baby does again,list1
 23,switch_obj,The group of friends left the discoteca late last night.,X-X-X until him remember areas yes july baby does again,list2
 24,noswitch_obj,My mom used the hose to water the plants.,X-X-X put area did bark its among why friday.,list2
@@ -107,5 +107,5 @@ item,condition,sentence,alternative,group
 53,switch_verb,I was waiting because my mom was cocinando our dinner tonight.,X-X-X our efforts should get nor his reflect does seeing billion.,list2
 54,noswitch_verb,I hosted a party and my friends danced a lot.,X-X-X falcon do taken know him perhaps decker he came.,list2
 54,switch_verb,I hosted a party and my friends bailaron a lot.,X-X-X falcon do taken know him perhaps decker he came.,list1
-55,noswitch_verb,The construction worker was working to repair the streets.,X-X-X relationships voices way million get essays she smaller,list1
-55,switch_verb,The construction worker was trabajando to repair the streets.,X-X-X relationships voices way million get essays she smaller,list2
+55,noswitch_verb,The construction worker was working to repair the streets.,X-X-X apparently voices way million get essays she smaller,list1
+55,switch_verb,The construction worker was trabajando to repair the streets.,X-X-X apparently voices way million get essays she smaller,list2
