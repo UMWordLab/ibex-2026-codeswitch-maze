@@ -1,15 +1,60 @@
 PennController.ResetPrefix(null); // makes commmand names simpler
 
 // trial to collect participant ID
+
+// Welcome screen and logging user's ID
 newTrial("IDentry",
-    newVar("partID").global(), // declare partID as a global variable
-    newText("instr", "Please enter your Prolific ID:").print(),
-    newHtml("partpage", "<input type='text' id='partID' name='participant ID' min='1' max='120'>").print(),
-    newButton("Next").print().wait(
-        getVar("partID").set(v => $("#partID").val()).testNot.is('') // wait for a valid input
-    )
+     // Automatically print all Text elements
+    defaultText
+        .cssContainer({"margin-bottom":"0em", "margin-left":"2em"})
+        .css("font-size", "16px")
+        .css("text-align", "left")
+        .print()
+    ,
+    defaultTextInput
+        .css("margin","1em")    // Add a 1em margin around this element
+        .css("margin-left", "6em")
+        .css("text-align", "left")
+        .print()
+        ,
+    defaultDropDown
+        .css("margin","1em")    // Add a 1em margin around this element
+        .css("margin-left", "6em")
+        .print()
+        ,
+    newText("Hi!")
+    ,
+    newText("To get started, we'll collect some basic information so that we can assign you credit and compare results across English language background groups.")
+    ,
+    newText("Enter your uniqname (<b>without the @umich.edu</b>):")
+    ,
+    // ID input
+    newTextInput("inputID", "")
+  //     .center()
+    ,
+    newText("Enter your full name:")
+    ,
+    // name input
+    newTextInput("inputname", "")
+  //     .center()
+    ,
+    newButton("Start")
+        .center()
+        .print()
+        // Only validate a click on Start when inputID has been filled
+        .wait( getTextInput("inputID").testNot.text("") )
+    ,
+    // Store the text from inputID into the Var element
+    newVar("partID")
+        .global()
+        .set(getTextInput("inputID") )
+    ,
+    newVar("partName")
+        .global()
+        .set(getTextInput("inputname") )
 )
-.log("partID", getVar("partID")); // ;og participant ID
+.log("partID", getVar("partID"))
+.log("partName", getVar("partName"))
 
 // header to log ID on every trial
 // run at the beginning of each trial
@@ -17,3 +62,27 @@ Header(
     newVar("partID").global() 
 )
 .log("partid", getVar("partID")); // log ID for each trial
+
+//bilingual scale
+newTrial("bilingualscale",
+    newHtml("scale_html", "bilingualscale.html")
+        .center()
+        .log()
+        .checkboxWarning("You must agree before continuing.")
+        .radioWarning("You need to select an option.")
+        .inputWarning("This field is required.")
+        .print()
+    ,
+    newButton("continue", "Continue")
+        .css("font-size","medium")
+        .center()
+        .print()
+        .wait(    
+            getHtml("scale_html").test.complete()
+            .failure( getHtml("scale_html").warn())
+            ,
+            newTimer("waitDemo", 500)
+                .start()
+                .wait()
+            )
+)
