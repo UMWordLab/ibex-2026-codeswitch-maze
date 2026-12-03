@@ -1,4 +1,4 @@
-PennController.ResetPrefix(null); // makes commmand names simpler
+PennController.ResetPrefix(null); // makes command names simpler
 PennController.DebugOff(); // disables debug messages
 
 var showProgressBar = false; // disables progress bar
