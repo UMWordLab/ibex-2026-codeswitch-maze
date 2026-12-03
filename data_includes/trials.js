@@ -107,7 +107,7 @@ newTrial("end",
           .text( getVar("uniqname") ) 
           .center()
           .print()
-      ,      ,    
+      ,         
       newVar("completiontimeset")
 //          .set ( v => "<p>Completion time: "+Date()+"</p>")
           .set ("<p>Completion time: "+Date()+"</p>")
