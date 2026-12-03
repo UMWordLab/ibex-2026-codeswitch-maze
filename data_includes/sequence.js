@@ -9,5 +9,5 @@ var shuffleSequence = seq("consent", "IDentry", "demo", "intro",
     sepWith("sep", rshuffle(endsWith("subj"), endsWith("obj"),endsWith("verb"),endsWith("adv"),endsWith("adj"))),
     "bilingualscale",
     "sendresults",
-    "completion"
+    "end"
 );
