@@ -4,7 +4,7 @@ PennController.ResetPrefix(null); // makes commmand names simpler
 var items = [
     ["setcounter", "__SetCounter__", { }],
     ["sendresults", "__SendResults__", { }],
-    ["sep", "MazeSeparator", { normalMessage: "Correct! Press any key to continue", errorMessage: "Incorrect! Press any key to continue." }],
+    ["sep", "MazeSeparator", { normalMessage: "Press any key to continue", errorMessage: "Incorrect! Press any key to continue." }],
     ["consent", "Form", { html: { include: "consent.html" } }],
     ["demo", "Form", { html: { include: "demo.html" }, validators: { age: function (s) { if (s.match(/^\d+$/)) return true; else return "Bad value for \u2018age\u2019";} } }],
     ["intro", "Form", { html: { include: "intro.html" } }],
