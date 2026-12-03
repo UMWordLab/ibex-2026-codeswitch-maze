@@ -9,7 +9,7 @@ Template("maze_stimuli.csv", row => newTrial(row.condition + "_" + row.item, "Pe
     )
     .log("counter", __counter_value_from_server__)   
     .log("item", row.item)         
-    .log("label", row.label)     
+    .log("label", row.condition)     
     .log("group", row.group) // log the assigned group
     )
 )
