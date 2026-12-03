@@ -1,0 +1,111 @@
+item,condition,sentence,item labels,alternative,group
+1,noswitch_subj,I just checked and the chicken inside the oven is still raw.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X these flights lot war anymore sunday own fees an might loan.,list1
+1,switch_subj,I just checked and the pollo inside the oven is still raw.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X these flights lot war anymore sunday own fees an might loan.,list2
+2,noswitch_subj,I heard that his neighbor was complaining about the noise.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10,X-X-X river year know suggest its disciplines think did wore.,list2
+2,switch_subj,I heard that his vecino was complaining about the noise.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10,X-X-X river year know suggest its disciplines think did wore.,list1
+3,noswitch_subj,The lawyer said that his boss was disappointed with the team.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11,X-X-X august some know but told our associations been can rains.,list1
+3,switch_subj,The lawyer said that his jefe was disappointed with the team.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11,X-X-X august some know but told our associations been can rains.,list2
+4,noswitch_subj,We went to the hospital and the nurse gave us the results.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X days be did whatever can own threw feet go may itself.,list2
+4,switch_subj,We went to the hospital and the enfermera gave us the results.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X days be did whatever can own threw feet go may itself.,list1
+5,noswitch_subj,She told me that her boyfriend is still living in the city.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X week up been know seemingly its does create we are today.,list1
+5,switch_subj,She told me that her novio is still living in the city.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X week up been know seemingly its does create we are today.,list2
+6,noswitch_subj,The milk is for the cake and the butter for the cookies.,w1 w2 w3 w4 w5 w6 w7 w8 switch w10 w11 w12,X-X-X apart him did and hear been own unable her had pressed.,list2
+6,switch_subj,The milk is for the cake and the mantequilla for the cookies.,w1 w2 w3 w4 w5 w6 w7 w8 switch w10 w11 w12,X-X-X apart him did and hear been own unable her had pressed.,list1
+7,noswitch_subj,This year all my money is going towards rent.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X away know how today an think offered dealt.,list1
+7,switch_subj,This year all my dinero is going towards rent.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X away know how today an think offered dealt.,list2
+8,noswitch_subj,The farmer had to wait because the avocados were not ripe yet.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X expects its get jobs should see recyclable your may hike got.,list2
+8,switch_subj,The farmer had to wait because the aguacates were not ripe yet.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X expects its get jobs should see recyclable your may hike got.,list1
+9,noswitch_subj,Remember that her shoes are outside the house.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X than know placed him soundly few today.,list1
+9,switch_subj,Remember that her zapatos are outside the house.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X than know placed him soundly few today.,list2
+10,noswitch_subj,It smelled good because the baker was baking this morning.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X symphony city should lot fondly how grades think having.,list2
+10,switch_subj,It smelled good because the panadero was baking this morning.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X symphony city should lot fondly how grades think having.,list1
+11,noswitch_subj,I told my mom that her soups are delicious.,w1 w2 w3 w4 w5 w6 switch w8 w9,X-X-X job if ran same know reopen him informed.,list1
+11,switch_subj,I told my mom that her caldos are delicious.,w1 w2 w3 w4 w5 w6 switch w8 w9,X-X-X job if ran same know reopen him informed.,list2
+12,noswitch_subj,The family loves traveling and Christmas is the perfect time for it,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X without dirty tremendous get Degreaser us say brought says are did.,list2
+12,switch_subj,The family loves traveling and Navidad is the perfect time for it.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X without dirty tremendous get Degreaser us say brought says are did.,list1
+13,noswitch_subj,The plates and the mugs are in the kitchen.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X hence few than nutty why did had sunday.,list1
+13,switch_subj,The plates and the tazas are in the kitchen.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X hence few than nutty why did had sunday.,list2
+14,noswitch_subj,It was cold because the window was left open last night.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11,X-X-X her speak should see indeed have areas role own always.,list2
+14,switch_subj,It was cold because the ventana was left open last night.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11,X-X-X her speak should see indeed have areas role own always.,list1
+15,noswitch_subj,I showed up late and the wedding was already ending.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X sunday go move new can wondered how believe behalf.,list1
+15,switch_subj,I showed up late and the boda was already ending.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X sunday go move new can wondered how believe behalf.,list2
+16,noswitch_subj,My friend and his wife were telling me about their wedding,w1 w2 w3 w4 switch w6 w7 w8 w9 w10 w11,X-X-X either lot than gave same agency do state might survive,list2
+16,switch_subj,My friend and his esposa were telling me about their wedding.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10 w11,X-X-X either lot than gave same agency do state might survive,list1
+17,noswitch_subj,It was raining so her makeup got smudged.,w1 w2 w3 w4 w5 switch w7 w8,X-X-X our amounts see know painted ago peacocks.,list1
+17,switch_subj,It was raining so her maquillaje got smudged.,w1 w2 w3 w4 w5 switch w7 w8,X-X-X our amounts see know painted ago peacocks.,list2
+18,noswitch_subj,The suit is dirty but his tie is clean.,w1 w2 w3 w4 w5 w6 switch w8 w9,X-X-X shook get salad know than vary me visit.,list2
+18,switch_subj,The suit is dirty but his corbata is clean.,w1 w2 w3 w4 w5 w6 switch w8 w9,X-X-X shook get salad know than vary me visit.,list1
+19,noswitch_subj,All his clothes and his toys are inside the cabinet.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X she january few but amid new design may viewed.,list1
+19,switch_subj,All his clothes and his juguetes are inside the cabinet.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X she january few but amid new design may viewed.,list2
+20,noswitch_subj,My dad said that the elves are in my garden.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X ran same year know waved new did as friday.,list2
+20,switch_subj,My mom said that the duendes are in my garden.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X ran same year know waved new did as friday.,list1
+21,noswitch_obj,Her mom went to the store to get groceries.,w1 w2 w3 w4 w5 switch w7 w8 w9,X-X-X may place he can gives do any saturdays.,list1
+21,switch_obj,Her mom went to the tienda to get groceries.,w1 w2 w3 w4 w5 switch w7 w8 w9,X-X-X may place he can gives do any saturdays.,list2
+22,noswitch_obj,The mayor is fixing up our town for the tourists.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X monday him mister did know gave been had theology.,list2
+22,switch_obj,The mayor is fixing up our pueblo for the tourists.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X monday him mister did know gave been had theology.,list1
+23,noswitch_obj,The group of friends left the club late last night,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X until him remember areas yes july baby does again,list1
+23,switch_obj,The group of friends left the discoteca late last night.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X until him remember areas yes july baby does again,list2
+24,noswitch_obj,My mom used the hose to water the plants.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X put area did bark its among why friday.,list2
+24,switch_obj,My mom used the manguera to water the plants.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X put area did bark its among why friday.,list1
+25,noswitch_obj,Do not forget to take the cakes out of the fridge.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11,X-X-X day united had days let remark say me who shrubs.,list1
+25,switch_obj,Do not forget to take the pasteles out of the fridge.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11,X-X-X day united had days let remark say me who shrubs.,list2
+26,noswitch_obj,I heard all the gossip when I came back from work.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10 w11,X-X-X river know let blouse see be days want have mean.,list2
+26,switch_obj,I heard all the chisme when I came back from work.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10 w11,X-X-X river know let blouse see be days want have mean.,list1
+27,noswitch_obj,Pass me a towel and the scissors I use to cut my hair.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11 w12 w13,X-X-X she we apart war him ceramics an ago us hot he whose.,list1
+27,switch_obj,Pass me a towel and the tijeras I use to cut my hair.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11 w12 w13,X-X-X she we apart war him ceramics an ago us hot he whose.,list2
+28,noswitch_obj,The grocery store was selling cheap lettuce yesterday,w1 w2 w3 w4 w5 w6 switch w8,X-X-X declined sorry him tuesday aspect tribune determine,list2
+28,switch_obj,The grocery store was selling cheap lechugas yesterday.,w1 w2 w3 w4 w5 w6 switch w8,X-X-X declined sorry him tuesday aspect tribune determine,list1
+29,noswitch_obj,The kid was giving water to the dog in the backyard.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10 w11,X-X-X save yes senate find did has nor did are likewise.,list1
+29,switch_obj,The kid was giving agua to the dog in the backyard.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10 w11,X-X-X save yes senate find did has nor did are likewise.,list2
+30,noswitch_obj,The woman needed her lawyer for the lawsuit.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X until sunday did august war let enjoyed,list2
+30,switch_obj,The woman needed her abogado for the lawsuit.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X until sunday did august war let enjoyed,list1
+31,noswitch_obj,He met a friend from the neighborhood where he used to work.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11 w12,X-X-X rich do myself want are apparently look be idea if more,list1
+31,switch_obj,He met a friend from the barrio where he used to work.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11 w12,X-X-X rich do myself want are apparently look be idea if more,list2
+32,noswitch_obj,The boy was excited to see the octopus at the zoo today.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X seem way reforms us two got kinetic it has ego mean.,list2
+32,switch_obj,The boy was excited to see the pulpo at the zoo today.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X seem way reforms us two got kinetic it has ego mean.,list1
+33,noswitch_obj,Give me some gum before the movie starts.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X so went mows system been knows kindly,list1
+33,switch_obj,Give me some chicle before the movie starts.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X so went mows system been knows kindly,list2
+34,noswitch_obj,I found the books that I needed on the shelf.,w1 w2 w3 switch w5 w6 w7 w8 w9 w10,X-X-X toward know thus have of senate do than alike.,list2
+34,switch_obj,I found the libros that I needed on the shelf.,w1 w2 w3 switch w5 w6 w7 w8 w9 w10,X-X-X toward know thus have of senate do than alike.,list1
+35,noswitch_obj,The artist had three boxes full of paints.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X anyway him look yours hair me iconic,list1
+35,switch_obj,The artist had three cajas full of paints.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X anyway him look yours hair me iconic,list2
+36,noswitch_obj,I need to put all the furniture inside the store.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X days did ago has been reaching impact day july.,list2
+36,switch_obj,I need to put all the muebles inside the store.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10,X-X-X days did ago has been reaching impact day july.,list1
+37,noswitch_obj,The cashier accidentally broke all the eggs when I was paying.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11,X-X-X elevate substantive crazy know now lived life do day tuesday.,list1
+37,switch_obj,The cashier accidentally broke all the huevos when I was paying.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11,X-X-X elevate substantive crazy know now lived life do day tuesday.,list2
+38,noswitch_obj,Remember to move the chairs after the meeting.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X get cases say asleep want why somebody.,list2
+38,switch_obj,Remember to move the sillas after the meeting.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X get cases say asleep want why somebody.,list1
+39,noswitch_obj,I bought a rug for the living room.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X sidebar be elk know are create made,list1
+39,switch_obj,I bought a tapete for the living room.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X sidebar be elk know are create made,list2
+40,noswitch_obj,The comedian had really good jokes and made everyone laugh.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X disrupt one percent city eagle men city remember bible.,list2
+40,switch_obj,The comedian had really good chistes and made everyone laugh.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X disrupt one percent city eagle men city remember bible.,list1
+41,noswitch_adj,Do not call my dad old because he gets mad.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X man began did july part should get hour meal.,list1
+41,switch_adj,Do not call my dad viejo because he gets mad.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10,X-X-X man began did july part should get hour meal.,list2
+42,noswitch_adj,His dog is always jealous of other animals.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X june so percent admiral go than january.,list2
+42,switch_adj,His dog is always celoso of other animals.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X june so percent admiral go than january.,list1
+43,noswitch_adj,My friend was single but she recently started dating someone.,w1 w2 w3 switch w5 w6 w7 w8 w9 w10,X-X-X either time areas know than congress service masses process.,list1
+43,switch_adj,My friend was soltera but she recently started dating someone.,w1 w2 w3 switch w5 w6 w7 w8 w9 w10,X-X-X either time areas know than congress service masses process.,list2
+44,noswitch_adj,The purse that my friend bought seems cheap compared to the others.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X drank been how myself relief role polls chairman he has himself.,list2
+44,switch_adj,The purse that my friend bought seems barata compared to the others.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12,X-X-X drank been how myself relief role polls chairman he has himself.,list1
+45,noswitch_adj,The woman found out that her friend was pregnant with twins.,w1 w2 w3 w4 w5 w6 w7 w8 switch w10 w11,X-X-X until large see make him myself any teaspoon your shapes.,list1
+45,switch_adj,The woman found out that her friend was embarazada with twins.,w1 w2 w3 w4 w5 w6 w7 w8 switch w10 w11,X-X-X until large see make him myself any teaspoon your shapes.,list2
+46,noswitch_adv,The woman used to go to bed early but now she likes to stay up late.,w1 w2 w3 w4 w5 w6 w7 w8 w9 switch w11 w12 w13 w14 w15 w16,X-X-X until idea did new we thus words been way man bunch is ways my park.,list2
+46,switch_adv,The woman used to go to bed early but ahora she likes to stay up late.,w1 w2 w3 w4 w5 w6 w7 w8 w9 switch w11 w12 w13 w14 w15 w16,X-X-X until idea did new we thus words been way man bunch is ways my park.,list1
+47,noswitch_adv,She woke up early to catch her bus.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X silk if issue can liked man hole.,list1
+47,switch_adv,She woke up temprano to catch her bus.,w1 w2 w3 switch w5 w6 w7 w8,X-X-X silk if issue can liked man hole.,list2
+48,noswitch_adv,My grandmother always goes on a walk after lunch.,w1 w2 switch w4 w5 w6 w7 w8 w9,X-X-X nevertheless public areas did be june black inches.,list2
+48,switch_adv,My grandmother siempre goes on a walk after lunch.,w1 w2 switch w4 w5 w6 w7 w8 w9,X-X-X nevertheless public areas did be june black inches.,list1
+49,noswitch_adv,I did not order food because honestly the restaurant seemed bad.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11,X-X-X our men feet care percent continent him yesterday church feet.,list1
+49,switch_adv,I did not order food because sinceramente the restaurant seemed bad.,w1 w2 w3 w4 w5 w6 switch w8 w9 w10 w11,X-X-X our men feet care percent continent him yesterday church feet.,list2
+50,noswitch_adv,My dad went to see the movie yesterday and he thought it was boring.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12 w13 w14,X-X-X born woman we may got knows determine any me problem get who suburbs.,list2
+50,switch_adv,My dad went to see the movie ayer and he thought it was boring.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11 w12 w13 w14,X-X-X born woman we may got knows determine any me problem get who suburbs.,list1
+51,noswitch_verb,The boy spends the night studying at the library.,w1 w2 w3 w4 w5 switch w7 w8 w9,X-X-X seem midst men again vehicles get who windows,list1
+51,switch_verb,The boy spends the night estudiando at the library.,w1 w2 w3 w4 w5 switch w7 w8 w9,X-X-X seem midst men again vehicles get who windows,list2
+52,noswitch_verb,They are always there dancing at every event.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X his thing could suburban did never values.,list2
+52,switch_verb,They are always there bailando at every event.,w1 w2 w3 w4 switch w6 w7 w8,X-X-X his thing could suburban did never values.,list1
+53,noswitch_verb,I was waiting because my mom was cooking our dinner tonight.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11,X-X-X our efforts should get nor his reflect does seeing billion.,list1
+53,switch_verb,I was waiting because my mom was cocinando our dinner tonight.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10 w11,X-X-X our efforts should get nor his reflect does seeing billion.,list2
+54,noswitch_verb,I hosted a party and my friends danced a lot.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10,X-X-X falcon do taken know him perhaps decker he came.,list2
+54,switch_verb,I hosted a party and my friends bailaron a lot.,w1 w2 w3 w4 w5 w6 w7 switch w9 w10,X-X-X falcon do taken know him perhaps decker he came.,list1
+55,noswitch_verb,The construction worker was working to repair the streets.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X relationships voices way million get essays she smaller,list1
+55,switch_verb,The construction worker was trabajando to repair the streets.,w1 w2 w3 w4 switch w6 w7 w8 w9,X-X-X relationships voices way million get essays she smaller,list2

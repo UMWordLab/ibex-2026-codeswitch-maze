@@ -6,14 +6,7 @@
     <td colspan="2" style="width: 30em; padding-bottom: 1em;">
     </td>
     </tr>
-    <!--
-    <tr>
-      <td>What is your Prolific ID:</td><td><input name="partid" type="text" size="30" class="obligatory" /></td>
-    </tr>
-    <tr>
-    <td colspan="2"><label class="error" for="Prolific ID"></label></td>
-    </tr>
-    --> 
+  
     <tr>
       <td>Age:</td><td><input name="age" type="text" size="30" class="obligatory" /></td>
     </tr>
@@ -28,11 +21,32 @@
     <td colspan="2"><label class="error" for="language"></label></td>
     </tr>
     
-      <tr>
+    <tr>
       <td>What other languages, if any, did you speak regularly and fluently while growing up (used with family, community, or as the language of instruction at school):</td><td><input name="multilingual" type="text" size="30" /></td>
     </tr>
     <tr>
     <td colspan="2"><label class="error" for="other languages"></label></td>
+    </tr>
+
+    <tr>
+      <td>Did you grow up in the US?:</td>
+      <td>
+        <input name="grewup_us" type="radio" value="yes" class="obligatory" /> Yes
+        <input name="grewup_us" type="radio" value="no" class="obligatory" /> No
+      </td>
+    </tr>
+
+    <tr>
+    <td colspan="2"><label class="error" for="grewup_us"></label></td>
+    </tr>
+
+
+    <tr>
+      <td>If you responded no, where did you grow up?</td>
+      <td><input name="grewup_other" type="text" size="30" /></td>
+    </tr>
+    <tr>
+    <td colspan="2"><label class="error" for="grewup_other"></label></td>
     </tr>
     
     </table>

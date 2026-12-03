@@ -6,7 +6,8 @@ var shuffleSequence = seq("consent", "demo", "IDentry", "intro",
     "setcounter", // putting counter after practice so it won't increment all at the same time when participants show up, as that messes up lists
     "starter",
     // trials named _dummy_ will be excluded by following:
-    sepWith("sep", rshuffle(startsWith("gulordava_"))),
+    sepWith("sep", rshuffle(startsWith("switch"), startsWith("noswitch"))),
+    "bilingualscale",
     "sendresults",
     "completion"
 );
