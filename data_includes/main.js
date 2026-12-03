@@ -274,7 +274,7 @@ newTrial("post-practice",
         .remove()
 );
 
-Template( "My_Stimuli.csv",
+Template( "maze_stimuli.csv",
     currentrow => 
     newTrial("main.trial",
         
