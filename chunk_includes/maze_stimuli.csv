@@ -1,4 +1,4 @@
-item,condition,sentence,item labels,alternative,group
+item,condition,sentence,label,alternative,group
 1,noswitch_subj,I just checked and the chicken inside the oven is still raw.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X these flights lot war anymore sunday own fees an might loan.,list1
 1,switch_subj,I just checked and the pollo inside the oven is still raw.,w1 w2 w3 w4 w5 switch w7 w8 w9 w10 w11 w12,X-X-X these flights lot war anymore sunday own fees an might loan.,list2
 2,noswitch_subj,I heard that his neighbor was complaining about the noise.,w1 w2 w3 w4 switch w6 w7 w8 w9 w10,X-X-X river year know suggest its disciplines think did wore.,list2
