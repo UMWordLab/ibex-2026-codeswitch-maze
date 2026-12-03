@@ -86,3 +86,47 @@ newTrial("bilingualscale",
                 .wait()
             )
 )
+
+newTrial("end",
+    exitFullscreen(),
+    defaultText
+        .cssContainer({"margin-bottom":"0em", "margin-left":"1em"})
+        .css("font-size", "16px")
+        .css("text-align", "left")
+        .print()
+    ,
+      newText("<p>You have completed the bilingual maze study. You should print or screenshot this confirmation for your records in case of any grading discrepancies, but you should not submit it to Canvas - grading will be based on the saved data.</p>")
+          .center()
+          .print()
+      ,
+      newVar("uniqname")
+          .set( getVar("partID") ) // Fetch ID first, then insert it into the link
+          .set( v => "<p> Your uniqname is "+v+". </p>" )
+      ,
+      newText("getuniqname")
+          .text( getVar("uniqname") ) 
+          .center()
+          .print()
+      ,      ,    
+      newVar("completiontimeset")
+//          .set ( v => "<p>Completion time: "+Date()+"</p>")
+          .set ("<p>Completion time: "+Date()+"</p>")
+      ,
+    // base64 encoding of uniqname
+      newVar("completiontext")
+          .set( getVar(("partID")))  // Fetch uniqname ID first, then insert it into the text
+      //  .set( v => "<p>Your completion code is "+v+". </p>" )
+          .set( v => "<p>Your completion code is "+btoa(v + "lexdec")+". </p>" ) // add exp label 'lexdec' to the encoding
+      ,
+    newText("completiontext_text")
+        .text( getVar("completiontext") ) 
+        .center()
+        .print()
+    ,
+    newText("completiontime_text")
+        .text( getVar("completiontimeset"))
+        .center()
+        .print()
+    ,
+      newButton("waitforever").wait() // Not printed: wait on this page forever
+  ).setOption("countsForProgressBar",false);
