@@ -1,7 +1,7 @@
 PennController.ResetPrefix(null); // makes commmand names simpler
 
 // template to load experimental stimuli from CSV file
-Template("maze_stimuli.csv", row => newTrial(row.condition + "_" + row.item, "PennController", newTrial(
+Template("maze_stimuli.csv", row => newTrial(row.item + "_" + row.condition, "PennController", newTrial(
         newController("Maze", {s: row.sentence, a: row.alternative, redo: true, time: 1000, emess: "Incorrect. Please wait..."})
             .print()
             .log()
