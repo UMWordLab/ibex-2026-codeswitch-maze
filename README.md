@@ -1,2 +1,3 @@
-# ibex-2024-maize_moth
-maze tool testing research ibex code
+# ibex-2026-codeswitch-maze
+
+code switching maze ibex
